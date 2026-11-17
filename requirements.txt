@@ -1,0 +1,8 @@
+pywebview>=4.4.0
+odfpy>=1.4.1
+pytest>=7.0.0
+jeepney>=0.7; sys_platform == "linux"
+# jeepney: desktop notifications over D-Bus (pure Python), used before notify-send.
+# On Linux pywebview also needs a window backend. setup.sh installs and tests
+# one automatically (pywebview[qt5] or pywebview[qt]); without one the app
+# runs in the web browser instead.

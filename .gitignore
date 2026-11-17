@@ -1,0 +1,47 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Build and distribution
+dist/
+build/
+out/
+coverage/
+*.egg-info/
+*.egg
+
+# Testing caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local data files generated during runs (data/ is the default data folder)
+data/
+demo_data/
+task_records.csv
+task_records.ods
+task_timer_settings.json
+task_timer.log
+.task_timer.lock
+.task_timer.instance.json
+
+# Node dependencies (rule compliance)
+node_modules/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Offline installs (see prepare_offline_install.sh)
+wheelhouse/
+
+# Mounted binary and its runtime directory
+Task_Manager/
+

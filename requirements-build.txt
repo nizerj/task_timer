@@ -1,0 +1,3 @@
+# Only needed to build the standalone binary (./build_binary.sh).
+# 6.10+: one-file binaries honour PYINSTALLER_RESET_ENVIRONMENT (used for --detach).
+pyinstaller>=6.10
